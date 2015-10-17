@@ -4,5 +4,5 @@
 
 [Hosts](https://github.com/the-learning-collective/wiki/wiki/Hosts)
 
-TLC pad -- our Riseup Pad jotting down notes and such
+[TLC pad](https://pad.riseup.net/p/tlcpad) -- our Riseup Pad jotting down notes and such
 
