@@ -36,3 +36,9 @@ Some stuff on Node.js and on Express.js, a popular web framework written for in 
 ## On the Frontend
 * [React.js tutorial](http://facebook.github.io/react/docs/tutorial.html)
 * ["Thinking React" article](https://facebook.github.io/react/docs/thinking-in-react.html)
+
+## From Books
+
+* [Javascript Alongé](https://facebook.github.io/react/docs/thinking-in-react.html)
+* [Functional Javascript](http://shop.oreilly.com/product/0636920028857.do)
+
