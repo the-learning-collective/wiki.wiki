@@ -2,9 +2,9 @@ These are some tools that some of us have found helpful in learning Javascript. 
 
 # Getting Started
 
-## In the REPL ([this is what "REPL" means!](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop))
+## In the REPL 
 
-These are some interactive approaches... Some are better than others.
+These are some interactive approaches... Some are better than others. ([This is what "REPL" means!](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop))
 
 * [Nodeschool.io](http://nodeschool.io/)'s [javascripting workshop](https://github.com/sethvincent/javascripting)
 * [Codacademy's Javascript track](https://www.codecademy.com/tracks/javascript)
