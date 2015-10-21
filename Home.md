@@ -4,3 +4,5 @@
 
 [Hosts](https://github.com/the-learning-collective/wiki/wiki/Hosts)
 
+[Resources](https://github.com/the-learning-collective/wiki/wiki/Resources)
+
