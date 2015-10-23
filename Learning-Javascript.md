@@ -42,3 +42,6 @@ Some stuff on Node.js and on Express.js, a popular web framework written for in 
 * [Javascript Alongé](https://facebook.github.io/react/docs/thinking-in-react.html)
 * [Functional Javascript](http://shop.oreilly.com/product/0636920028857.do)
 
+## From The Top of My Head
+
+* lalallallal
